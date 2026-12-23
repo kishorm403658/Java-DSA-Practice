@@ -1,0 +1,45 @@
+
+/*
+ * Problem 002: Reverse First M Elements of an Array
+ *
+ * Difficulty: Easy
+ * Topic: Arrays
+ *
+ * Description:
+ * Reverse the first M elements of the given array.
+ * Keep the remaining elements in their original positions.
+ *
+ * Approach:
+ * Use two pointers, start and end.
+ * Swap the elements until start becomes greater than end.
+ *
+ * Time Complexity: O(m)
+ * Space Complexity: O(1)
+ */
+
+class ReverseFirstM {
+    public static void main(String[] args) {
+
+        int[] arr = {1, 2, 3, 4, 5};
+        int m = 3;
+
+        int start = 0;
+        int end = m - 1;
+
+        while (start < end) {
+
+            int temp = arr[start];
+            arr[start] = arr[end];
+            arr[end] = temp;
+
+            start++;
+            end--;
+        }
+
+        System.out.print("Reversed Array: ");
+
+        for (int i = 0; i < arr.length; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
