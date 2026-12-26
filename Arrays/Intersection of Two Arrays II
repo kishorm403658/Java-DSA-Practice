@@ -1,0 +1,55 @@
+
+/*
+ * Title: Intersection of Two Arrays II
+ * Difficulty: Easy
+ * Topic: Arrays, Sorting, Two Pointers
+ *
+ * Description:
+ * Find the common elements between two arrays.
+ * Duplicate elements must be included based on their frequency.
+ *
+ * Approach:
+ * 1. Sort both arrays.
+ * 2. Use two pointers to compare elements.
+ * 3. Store matching elements in an ArrayList.
+ * 4. Convert the ArrayList into an integer array.
+ *
+ * Time Complexity: O(n log n + m log m)
+ * Space Complexity: O(n + m) including sorting and result storage.
+ */
+
+import java.util.*;
+
+class Solution {
+    public int[] intersect(int[] nums1, int[] nums2) {
+
+        Arrays.sort(nums1);
+        Arrays.sort(nums2);
+
+        int i = 0, j = 0;
+        ArrayList<Integer> list = new ArrayList<>();
+
+        while (i < nums1.length && j < nums2.length) {
+
+            if (nums1[i] == nums2[j]) {
+                list.add(nums1[i]);
+                i++;
+                j++;
+            }
+            else if (nums1[i] < nums2[j]) {
+                i++;
+            }
+            else {
+                j++;
+            }
+        }
+
+        int[] result = new int[list.size()];
+
+        for (int k = 0; k < list.size(); k++) {
+            result[k] = list.get(k);
+        }
+
+        return result;
+    }
+}
