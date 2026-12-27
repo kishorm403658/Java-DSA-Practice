@@ -2,10 +2,7 @@
  * Problem: Contains Duplicate II
  * LeetCode: 219
  * Difficulty: Easy
- * Topic: Array, HashSet, Sliding Window
- * Approach: Sliding Window
  * Time Complexity: O(n)
- * Space Complexity: O(k)
  */
 
 import java.util.*;
