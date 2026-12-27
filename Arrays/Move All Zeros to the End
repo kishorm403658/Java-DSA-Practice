@@ -3,17 +3,7 @@
  *
  * Difficulty: Easy
  * Topic: Arrays
- *
- * Description:
- * Move all zeros to the end of the array
- * without changing the order of non-zero elements.
- *
- * Approach:
- * Use an index to place non-zero elements first.
- * Fill the remaining positions with zeros.
- *
  * Time Complexity: O(n)
- * Space Complexity: O(1)
  */
 
 class MoveZeros {
