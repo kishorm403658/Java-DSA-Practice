@@ -6,7 +6,6 @@
  */
 class FindLargest {
     public static void main(String[] args) {
-
         int[] arr = {10, 25, 8, 45, 32};
 
         int max = arr[0];
