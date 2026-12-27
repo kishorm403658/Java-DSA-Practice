@@ -5,7 +5,6 @@
  * Topic: Arrays
  * Time Complexity: O(n)
  */
-
 class MoveZeros {
     public static void main(String[] args) {
 
