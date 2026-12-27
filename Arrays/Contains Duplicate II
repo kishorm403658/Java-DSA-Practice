@@ -4,7 +4,6 @@
  * Difficulty: Easy
  * Time Complexity: O(n)
  */
-
 import java.util.*;
 
 class Solution {
