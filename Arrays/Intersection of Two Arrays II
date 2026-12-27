@@ -3,19 +3,7 @@
  * Title: Intersection of Two Arrays II
  * Difficulty: Easy
  * Topic: Arrays, Sorting, Two Pointers
- *
- * Description:
- * Find the common elements between two arrays.
- * Duplicate elements must be included based on their frequency.
- *
- * Approach:
- * 1. Sort both arrays.
- * 2. Use two pointers to compare elements.
- * 3. Store matching elements in an ArrayList.
- * 4. Convert the ArrayList into an integer array.
- *
  * Time Complexity: O(n log n + m log m)
- * Space Complexity: O(n + m) including sorting and result storage.
  */
 
 import java.util.*;
