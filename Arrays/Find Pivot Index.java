@@ -6,7 +6,6 @@
  * Topic: Array, Prefix and Suffix Product
  * Time Complexity: O(n)
  */
-
 class Solution {
     public int[] productExceptSelf(int[] nums) {
 
